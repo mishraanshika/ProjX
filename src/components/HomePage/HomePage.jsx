@@ -65,9 +65,34 @@ const HomePage = () => {
           <HeroSlider sliderData={homePageData?.sliders} />
 
           {/* Categories Section with different temple services */}
-          {homePageData?.categories?.length > 0 && (
-            <HomeCategories categoriesData={homePageData?.categories} />
-          )}
+          {/* --- Custom Pooja Section --- */}
+<section className="my-12">
+  <div className="container mx-auto text-center">
+    <h2 className="text-3xl font-bold mb-4">Essential Poojas</h2>
+    <p className="text-gray-600 mb-8">
+      Discover sacred poojas and temple rituals to enrich your spiritual life.
+    </p>
+
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {[
+        { title: "Ganesh Pooja", temple: "ISKCON Temple" },
+        { title: "Lakshmi Pooja", temple: "Kanaka Durga Temple" },
+        { title: "Satyanarayana Pooja", temple: "Tirupati Temple" },
+        { title: "Rudrabhishek", temple: "Kashi Vishwanath Temple" },
+      ].map((p, index) => (
+        <div
+          key={index}
+          className="bg-yellow-50 rounded-2xl p-6 shadow-sm hover:shadow-md transition"
+        >
+          <h3 className="text-xl font-semibold mb-2">{p.title}</h3>
+          <p className="text-gray-700">{p.temple}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+{/* --- End of Custom Section --- */}
+
 
           {/* Dynamic Sections based on the data received from the backend */}
           {homePageData?.sections?.length > 0 ? (

@@ -48,6 +48,12 @@ const CategoryDetails = () => {
   const [providerstTotal, setProvidersTotal] = useState(0);
   const [providers, setProviders] = useState([]);
   const limit = 6;
+  const poojas = [
+  { title: "Ganesh Pooja", provider: "ISKCON Temple" },
+  { title: "Lakshmi Pooja", provider: "Kanaka Durga Temple" },
+  { title: "Satyanarayana Pooja", provider: "Tirupati Temple" },
+  { title: "Rudrabhishek", provider: "Kashi Vishwanath Temple" },
+];
 
   const breakpoints = {
     320: {
@@ -187,7 +193,19 @@ const CategoryDetails = () => {
   return (
     <Layout>
       <CategoryBreadcrumb selectedCategories={selectedCategories} />
+      <div className="container mx-auto my-8">
+  <h2 className="text-2xl font-bold mb-4">Available Poojas</h2>
+  <ul className="list-disc pl-5 space-y-2">
+    {poojas.map((p, index) => (
+      <li key={index}>
+        <strong>{p.title}</strong> — {p.provider}
+      </li>
+    ))}
+  </ul>
+</div>
+
       <section className="category-details">
+
         <div className="container mx-auto">
           <div className="sub-cateSec">
             {loading || (subCategories && subCategories.length > 0) ? (
@@ -272,6 +290,23 @@ const CategoryDetails = () => {
                         </div>
                       ))}
                   </div>
+
+                  {/* Static list of poojas */}
+<div className="pooja-section mt-12">
+  <h2 className="text-2xl font-semibold mb-4">Available Poojas</h2>
+  <ul className="space-y-3">
+    {poojas.map((pooja, index) => (
+      <li
+        key={index}
+        className="border rounded-lg p-4 shadow-sm bg-white"
+      >
+        <h3 className="text-lg font-medium">{pooja.title}</h3>
+        <p className="text-gray-600">Provider: {pooja.provider}</p>
+      </li>
+    ))}
+  </ul>
+</div>
+
                 </div>
               </div>
               {providers?.length > 6 && (
