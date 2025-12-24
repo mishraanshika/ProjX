@@ -102,11 +102,11 @@ const LandingPage = () => {
     }
     return false;
   }
-  // useEffect(() => {
-  //   if(checkLocationAvailable()) {
-  //     router.push("/");
-  //   }
-  // }, [locationData]);
+   useEffect(() => {
+     if(checkLocationAvailable()) {
+       router.push("/");
+     }
+   }, [locationData]);
   if (isLoading) {
     return <Loader />;
   }
@@ -123,7 +123,11 @@ const LandingPage = () => {
     <>
       <MainLocation
         landingPageBg={landingPageData?.landing_page_backgroud_image}
-        landingPageLogo={landingPageData?.landing_page_logo}
+        landingPageLogo={
+          <span style={{cursor: 'pointer'}} onClick={() => router.push("/")}>
+            <img src={landingPageData?.landing_page_logo} alt="Landing Page Logo" />
+          </span>
+        }
         title={landingPageData?.landing_page_title}
       />
       {landingPageData?.category_section_status === 1 &&

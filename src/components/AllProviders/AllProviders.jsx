@@ -1,4 +1,4 @@
-import { getCategoriesApi, getProviders } from "@/api/apiRoutes";
+import { getCategoriesApi, getProviders as getTemples } from "@/api/apiRoutes";
 import {
   Select,
   SelectContent,
@@ -19,16 +19,16 @@ import { useTranslation } from "../Layout/TranslationContext";
 import Link from "next/link";
 import { IoFilterOutline } from "react-icons/io5";
 
-const AllProviders = () => {
+const AllTemples = () => {
   const locationData = useSelector((state) => state?.location);
   const t = useTranslation();
-  const [providers, setProviders] = useState([]);
+  const [temples, setTemples] = useState([]);
   const [total, setTotal] = useState(0);
   const [searchQuery, setSearchQuery] = useState("");
   const [sortOption, setSortOption] = useState("popularity");
   const [category, setCategory] = useState();
   const [offset, setOffset] = useState(0); // Offset for pagination
-  const limit = 9; // Number of providers per fetch
+  const limit = 9; // Number of temples per fetch
   const [loading, setLoading] = useState(false); // To manage button loading state
   const [isloadMore, setIsloadMore] = useState(false);
   const [categories, setCategories] = useState([]); // State for all categories
@@ -50,14 +50,14 @@ const AllProviders = () => {
   const handleSortChange = (value) => setSortOption(value);
   const handleCategoryChange = (value) => setCategory(value);
 
-  const fetchAllProviders = async (append = false, customOffset = offset) => {
+  const fetchAllTemples = async (append = false, customOffset = offset) => {
     if (append) {
       setIsloadMore(true); // Set Load More button state to loading
     } else {
       setLoading(true); // Set initial fetch to loading
     }
     try {
-      const response = await getProviders({
+      const response = await getTemples({
         latitude: locationData?.lat,
         longitude: locationData?.lng,
         offset: customOffset, // Use the passed offset value
@@ -69,9 +69,9 @@ const AllProviders = () => {
 
       setTotal(response?.total);
 
-      // Append new providers if "append" is true
-      setProviders((prevProviders) =>
-        append ? [...prevProviders, ...response?.data] : response?.data
+      // Append new temples if "append" is true
+      setTemples((prevTemples) =>
+        append ? [...prevTemples, ...response?.data] : response?.data
       );
     } catch (error) {
       console.log(error);
@@ -86,11 +86,11 @@ const AllProviders = () => {
     const newOffset = offset + limit;
     setOffset(newOffset); // Update the state for offset
 
-    // Pass the computed offset directly to fetchAllProviders
-    await fetchAllProviders(true, newOffset); // Ensure the correct offset is used
+    // Pass the computed offset directly to fetchAllTemples
+    await fetchAllTemples(true, newOffset); // Ensure the correct offset is used
   };
   const handleSerch = () => {
-    fetchAllProviders();
+    fetchAllTemples();
   };
 
   // Fetch categories when component mounts
@@ -100,21 +100,21 @@ const AllProviders = () => {
 
   // Initial Fetch
   useEffect(() => {
-    fetchAllProviders(false, 0);
+    fetchAllTemples(false, 0);
   }, [sortOption, category]);
 
   const [filter, setFilter] = useState(false)
 
   return (
     <Layout>
-      <BreadCrumb firstEle={t("providers")} firstEleLink={"/providers"} />
+      <BreadCrumb firstEle={t("temples")} firstEleLink={"/temples"} />
 
-      <section className="all-providers">
+      <section className="all-temples">
         <div className="commanSec mt-12 flex flex-col items-start justify-center gap-6 w-full container mx-auto">
           <div className="Headlines flex flex-col w-full">
-            <span className="text-2xl font-semibold">{t("all_providers")}</span>
+            <span className="text-2xl font-semibold">{t("all_temples")}</span>
             <span className="description_color">
-              {providers?.length} {t("of")} {total} {total === 1 ? t("provider") : t("providers")}
+              {temples?.length} {t("of")} {total} {total === 1 ? t("temple") : t("temples")}
             </span>
           </div>
 
@@ -206,7 +206,7 @@ const AllProviders = () => {
           </div>
         </div>
 
-        {/* Providers List */}
+        {/* Temples List */}
         <div className="commanDataSec light_bg_color p-4 w-full mt-6">
           <div className="container mx-auto py-6">
             {loading ? (
@@ -215,15 +215,15 @@ const AllProviders = () => {
                   <NearbyProviderCardSkeleton key={index} />
                 ))}
               </div>
-            ) : providers?.length > 0 ? (
+            ) : temples?.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {providers.map((provider, index) => (
+                {temples.map((temple, index) => (
                   <div key={index}>
                     <Link
-                      href={`/provider-details/${provider?.slug}`}
-                      title={provider?.name}
+                      href={`/temple-details/${temple?.slug}`}
+                      title={temple?.name}
                     >
-                      <NearbyProviderCard provider={provider} />
+                      <NearbyProviderCard provider={temple} />
                     </Link>
                   </div>
                 ))}
@@ -232,8 +232,8 @@ const AllProviders = () => {
               // Empty State
               <div className="w-full h-[60vh] flex items-center justify-center">
                 <NoDataFound
-                  title={t("noProviderFound")}
-                  desc={t("noProviderFoundText")}
+                  title={t("noTempleFound")}
+                  desc={t("noTempleFoundText")}
                 />
               </div>
             )}

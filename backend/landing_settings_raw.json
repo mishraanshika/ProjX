@@ -1,0 +1,465 @@
+{
+    "error": false,
+    "message": "Settings received successfully",
+    "data": {
+        "social_media": [
+            {
+                "url": "https://twitter.com/wrteamin",
+                "file": "x.png"
+            },
+            {
+                "url": "https://www.linkedin.com/company/wrteam/",
+                "file": "li.png"
+            },
+            {
+                "url": "https://api.whatsapp.com/send/?ph",
+                "file": "w.png"
+            },
+            {
+                "url": "https://www.facebook.com/wrteam.in/",
+                "file": "f.png"
+            },
+            {
+                "url": "https://www.youtube.com/channel/UCLt9XRUuiWsqKng4681_6cQ",
+                "file": "Youtube.png"
+            },
+            {
+                "url": "https://www.instagram.com/wrteam.in/?hl=en",
+                "file": "insta.png"
+            }
+        ],
+        "category_section_title": "Puja & Temple Services",
+        "category_section_description": "Discover top-notch services tailored to meet your every need. Our professionals are dedicated to providing reliable and efficient solutions for your home and beyond.",
+        "rating_section_title": "What people say about our services",
+        "rating_section_description": "Read feedback from our valued customers to see how we’ve made a difference for them. Your opinion matters to us—share your experience and help others make informed decisions.",
+        "faq_section_title": "Frequently Asked Questions",
+        "faq_section_description": "Find answers to common questions about our services, how to use the app, and more. If you have any additional questions, feel free to reach out to our support team for further assistance.",
+        "landing_page_logo": "https://edemand.wrteam.me/public/uploads/web_settings/1712290334_c232acc0fea1307e8e97.png",
+        "landing_page_backgroud_image": "https://edemand.wrteam.me/public/uploads/web_settings/1727435552_acdf7561ec6b35394f6f.jpeg",
+        "rating_section_status": 1,
+        "faq_section_status": 1,
+        "category_section_status": 1,
+        "category_ids": [
+            "213",
+            "221",
+            "222",
+            "240",
+            "246",
+            "252",
+            "259",
+            "265",
+            "270"
+        ],
+        "rating_ids": [
+            ",86,85,81,73,42,27,26"
+        ],
+        "landing_page_title": "Connecting You to Temples, Priests & Sacred Rituals",
+        "process_flow_title": "How MahaDevaSthanam Works",
+        "process_flow_description": "Choose your puja, connect with a priest, fix the date and time, and perform the ritual peacefully!",
+        "process_flow_status": 1,
+        "cookie_consent_status": 1,
+        "cookie_consent_title": "🍪 We Value Your Privacy",
+        "cookie_consent_description": "This website uses cookies to enhance your browsing experience, analyze site traffic, and serve relevant content. By clicking \"Accept\", you consent to our use of cookies.",
+        "app_section_status": 1,
+        "customer_web_maintenance_mode": "0",
+        "message_for_customer_web": "Our website is currently undergoing scheduled maintenance.\r\nWe'll be back online shortly — thank you for your patience!",
+        "customer_web_maintenance_schedule_date": "2025-10-16 11:00 to 2025-10-16 23:59",
+        "disable_landing_page_settings_status": 0,
+        "default_latitude": "23.242000",
+        "default_longitude": "69.666900",
+        "web_maintenance_mode": 1,
+        "register_provider_from_web_setting_status": 1,
+        "partner_login_url": "https://edemand.wrteam.me/partner/login",
+        "partner_register_url": "https://edemand.wrteam.me/auth/create_user",
+        "ratings": [
+            {
+                "id": "86",
+                "rating": "5",
+                "comment": "World Cleaning exceeded my expectations with their professional, meticulous, and odor-eliminating sofa cleaning service. Highly recommended!",
+                "user_name": "Hanyang Wang",
+                "service_name": "Sofa Cleaning",
+                "rated_on": "2023-06-28 16:58:50",
+                "partner_name": "Sameera",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1687947204_fd35cd7c5a8e78a9286e.jpg",
+                "images": [
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687951730_7ebbaf0c80a01947b3a3.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687951730_2b8f3355aabf89ae473d.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687951730_8a5e1965ecf18e9c01af.jpg"
+                ]
+            },
+            {
+                "id": "85",
+                "rating": "5",
+                "comment": "World Cleaning delivered an exceptional kitchen cleaning service. Professional, detail-oriented, and eco-friendly. Highly recommended for reliable and sparkling clean results. Thank you, World Cleaning!",
+                "user_name": "Hanyang Wang",
+                "service_name": "Kitchen Cleaning",
+                "rated_on": "2023-06-28 16:04:11",
+                "partner_name": "Sameera",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1687947204_fd35cd7c5a8e78a9286e.jpg",
+                "images": [
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687948451_5e39e50eaafeb45362d3.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687948451_f2869b93cff1760e4d35.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687948451_44c00f963a758ed7c35e.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687948451_637d1585a0e152f3d970.jpg",
+                    "https://edemand.wrteam.me/public/uploads/ratings/1687948451_9c8e1b5cb88d9795b056.jpg"
+                ]
+            },
+            {
+                "id": "81",
+                "rating": "5",
+                "comment": "Awesome Service,\nPolite behaviour,\nComplete  geyserInstallation,\nrecommended to all",
+                "user_name": "Wrteam",
+                "service_name": "Geyser Installation",
+                "rated_on": "2023-05-24 08:06:49",
+                "partner_name": "Electric",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1713127745_b2ad80a25b45f12f8087.png",
+                "images": [
+                    "https://edemand.wrteam.me/public/uploads/ratings/1688903491_7391f98d7934b9b5e0d5.jpg"
+                ]
+            },
+            {
+                "id": "73",
+                "rating": "5",
+                "comment": "Everything was done professionally. Very good service.",
+                "user_name": "rainscript",
+                "service_name": "Geyser Installation",
+                "rated_on": "2022-11-14 16:00:03",
+                "partner_name": "Electric",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/default.png",
+                "images": []
+            },
+            {
+                "id": "42",
+                "rating": "5",
+                "comment": "Good honest worker who soes exactly what you requested. Thank you!",
+                "user_name": "Rashmi Hirani",
+                "service_name": "Premium Laundry",
+                "rated_on": "2022-11-14 16:23:04",
+                "partner_name": "Himani",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1668423343_c2785e28c323da4682a4.jpg",
+                "images": []
+            },
+            {
+                "id": "27",
+                "rating": "5",
+                "comment": "Amazing effort,came on time,very effecient.have a good day thankyou",
+                "user_name": "Rashmi Hirani",
+                "service_name": "Womens Haircut",
+                "rated_on": "2022-11-14 15:57:00",
+                "partner_name": "Jack",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1668423343_c2785e28c323da4682a4.jpg",
+                "images": []
+            },
+            {
+                "id": "26",
+                "rating": "5",
+                "comment": "Good honest worker who soes exactly what you requested. Thank you!",
+                "user_name": "Rashmi Hirani",
+                "service_name": "Car Service",
+                "rated_on": "2022-11-14 15:56:24",
+                "partner_name": "amarik",
+                "profile_image": "https://edemand.wrteam.me/public/backend/assets/profiles/1668423343_c2785e28c323da4682a4.jpg",
+                "images": []
+            }
+        ],
+        "categories": [
+            {
+                "id": "213",
+                "parent_id": "0",
+                "name": "Home Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277585_1c2b3fe0c7c9067af624.svg",
+                "slug": "home-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-02 12:42:28",
+                "updated_at": "2025-02-13 11:33:29",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Home Services"
+            },
+            {
+                "id": "221",
+                "parent_id": "0",
+                "name": "Ac Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277657_7586bb9b7b02d17fbb38.svg",
+                "slug": "ac-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-02 14:12:23",
+                "updated_at": "2025-02-11 18:10:57",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Ac Services"
+            },
+            {
+                "id": "222",
+                "parent_id": "0",
+                "name": "Laundry Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277630_1454a30cac175041d015.svg",
+                "slug": "laundry-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-02 15:07:57",
+                "updated_at": "2025-02-11 18:10:30",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Laundry Services"
+            },
+            {
+                "id": "240",
+                "parent_id": "0",
+                "name": "Plumbing Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277857_575f9a7fc5dfe0b63357.svg",
+                "slug": "plumbing-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-02 15:58:38",
+                "updated_at": "2025-02-11 18:14:17",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Plumbing Services"
+            },
+            {
+                "id": "246",
+                "parent_id": "0",
+                "name": "Pest Control Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277830_55eb2980983ed765830a.svg",
+                "slug": "pest-control-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-03 11:31:12",
+                "updated_at": "2025-02-11 18:13:50",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Pest Control Services"
+            },
+            {
+                "id": "252",
+                "parent_id": "0",
+                "name": "Electronic Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277804_5de79299ac54a3b65814.svg",
+                "slug": "electronic-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-05 10:19:46",
+                "updated_at": "2025-02-11 18:13:24",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Electronic Services"
+            },
+            {
+                "id": "259",
+                "parent_id": "0",
+                "name": "Mechanic Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277769_f7a925e689a04081eb59.svg",
+                "slug": "mechanic-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-08 09:52:25",
+                "updated_at": "2025-02-11 18:12:49",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Mechanic Services"
+            },
+            {
+                "id": "265",
+                "parent_id": "0",
+                "name": "Salon Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277745_0a109dc0054a4f7374a6.svg",
+                "slug": "salon-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-08 12:08:47",
+                "updated_at": "2025-02-11 18:12:25",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Salon Services"
+            },
+            {
+                "id": "270",
+                "parent_id": "0",
+                "name": "Carpenter Services",
+                "image": "https://edemand.wrteam.me/public/uploads/categories/1739277705_997bdd15a799f62f8da7.svg",
+                "slug": "carpenter-services",
+                "admin_commission": "0",
+                "status": "1",
+                "created_at": "2022-11-08 13:25:14",
+                "updated_at": "2025-02-11 18:11:45",
+                "dark_color": "#2a2c3e",
+                "light_color": "#ffffff",
+                "translated_name": "Carpenter Services"
+            }
+        ],
+        "process_flow_data": [
+            {
+                "id": 1,
+                "title": "Request Service",
+                "description": "Easily request the service you need with just a few taps. Get started quickly and effortlessly!",
+                "image": "https://edemand.wrteam.me/public/uploads/web_settings/1728038098_97ac34997ed2ee92e9f6.png",
+                "translated_title": "Request Service",
+                "translated_description": "Easily request the service you need with just a few taps. Get started quickly and effortlessly!"
+            },
+            {
+                "id": 2,
+                "title": "Match with Providers",
+                "description": "Find the perfect provider for your service needs. Our smart matching ensures you get the best fit.",
+                "image": "https://edemand.wrteam.me/public/uploads/web_settings/1728038003_14c6cf9429a5e5a8f5e1.png",
+                "translated_title": "Match with Providers",
+                "translated_description": "Find the perfect provider for your service needs. Our smart matching ensures you get the best fit."
+            },
+            {
+                "id": 3,
+                "title": "Monitor Progress",
+                "description": "Stay updated on your service progress in real-time. Track every step and stay informed.",
+                "image": "https://edemand.wrteam.me/public/uploads/web_settings/1712289102_5f4cd2d127ceb36b69a0.png",
+                "translated_title": "Monitor Progress",
+                "translated_description": "Stay updated on your service progress in real-time. Track every step and stay informed."
+            },
+            {
+                "id": 4,
+                "title": "Receive Quality Results",
+                "description": "Enjoy top-quality results delivered right to your doorstep. Satisfaction guaranteed with every service.",
+                "image": "https://edemand.wrteam.me/public/uploads/web_settings/1712289102_089f079a3cb8fd99f6c2.png",
+                "translated_title": "Receive Quality Results",
+                "translated_description": "Enjoy top-quality results delivered right to your doorstep. Satisfaction guaranteed with every service."
+            }
+        ],
+        "faqs": [
+            {
+                "id": "9",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "What is eDemand?",
+                "answer": "eDemand is a multi-vendor on-demand home and doorstep services marketplace platform that comes with a Flutter app and an admin panel.",
+                "translated_question": "What is eDemand?",
+                "translated_answer": "eDemand is a multi-vendor on-demand home and doorstep services marketplace platform that comes with a Flutter app and an admin panel."
+            },
+            {
+                "id": "10",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "What are the features of eDemand?",
+                "answer": "Some of the features of eDemand include multi-vendor support, multiple categories for services, real-time order tracking, in-app messaging, and payment integration.",
+                "translated_question": "What are the features of eDemand?",
+                "translated_answer": "Some of the features of eDemand include multi-vendor support, multiple categories for services, real-time order tracking, in-app messaging, and payment integration."
+            },
+            {
+                "id": "11",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "What is the technology used to build eDemand?",
+                "answer": "eDemand is built using the Flutter framework, which is an open-source mobile application development framework created by Google.",
+                "translated_question": "What is the technology used to build eDemand?",
+                "translated_answer": "eDemand is built using the Flutter framework, which is an open-source mobile application development framework created by Google."
+            },
+            {
+                "id": "13",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Is eDemand easy to use for customers and service providers?",
+                "answer": "Yes, eDemand is designed to be user-friendly for both customers and service providers. The app and admin panel provide clear and intuitive interfaces for managing orders and services.",
+                "translated_question": "Is eDemand easy to use for customers and service providers?",
+                "translated_answer": "Yes, eDemand is designed to be user-friendly for both customers and service providers. The app and admin panel provide clear and intuitive interfaces for managing orders and services."
+            },
+            {
+                "id": "14",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "What types of services can be offered on eDemand?",
+                "answer": "eDemand supports a wide range of services, including home cleaning, beauty and wellness, appliance repair, handyman services, and much more.",
+                "translated_question": "What types of services can be offered on eDemand?",
+                "translated_answer": "eDemand supports a wide range of services, including home cleaning, beauty and wellness, appliance repair, handyman services, and much more."
+            },
+            {
+                "id": "15",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "How does eDemand handle payments?",
+                "answer": "eDemand integrates with popular payment gateways such as PayPal and Stripe to handle payments securely and efficiently.",
+                "translated_question": "How does eDemand handle payments?",
+                "translated_answer": "eDemand integrates with popular payment gateways such as PayPal and Stripe to handle payments securely and efficiently."
+            },
+            {
+                "id": "16",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Is eDemand scalable for larger marketplaces?",
+                "answer": "Yes, eDemand is built to be scalable and can handle larger marketplaces with multiple vendors and services.",
+                "translated_question": "Is eDemand scalable for larger marketplaces?",
+                "translated_answer": "Yes, eDemand is built to be scalable and can handle larger marketplaces with multiple vendors and services."
+            },
+            {
+                "id": "17",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "What types of services can I book on eDemand?",
+                "answer": "eDemand supports a wide range of services, including home cleaning, beauty and wellness, appliance repair, handyman services, and much more.",
+                "translated_question": "What types of services can I book on eDemand?",
+                "translated_answer": "eDemand supports a wide range of services, including home cleaning, beauty and wellness, appliance repair, handyman services, and much more."
+            },
+            {
+                "id": "18",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Can I cancel or reschedule an order on eDemand?",
+                "answer": "Yes, you can cancel or reschedule an order on eDemand as long as you do it within the cancellation/rescheduling policy provided by the service provider.",
+                "translated_question": "Can I cancel or reschedule an order on eDemand?",
+                "translated_answer": "Yes, you can cancel or reschedule an order on eDemand as long as you do it within the cancellation/rescheduling policy provided by the service provider."
+            },
+            {
+                "id": "19",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "How do I rate and provide feedback on a service provider on eDemand?",
+                "answer": "After your service is completed, you can rate and provide feedback on the service provider through the app. Your feedback can help improve the quality of services provided on the platform.",
+                "translated_question": "How do I rate and provide feedback on a service provider on eDemand?",
+                "translated_answer": "After your service is completed, you can rate and provide feedback on the service provider through the app. Your feedback can help improve the quality of services provided on the platform."
+            },
+            {
+                "id": "20",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Can I request a specific service provider on eDemand?",
+                "answer": "Yes, you can request a specific service provider on eDemand, but the availability of the service provider will depend on their schedule.",
+                "translated_question": "Can I request a specific service provider on eDemand?",
+                "translated_answer": "Yes, you can request a specific service provider on eDemand, but the availability of the service provider will depend on their schedule."
+            },
+            {
+                "id": "21",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Can I book services in advance on eDemand?",
+                "answer": "Yes, you can book services in advance on eDemand by selecting the date and time that works best for you.",
+                "translated_question": "Can I book services in advance on eDemand?",
+                "translated_answer": "Yes, you can book services in advance on eDemand by selecting the date and time that works best for you."
+            },
+            {
+                "id": "22",
+                "status": "1",
+                "created_at": "10-03-2023",
+                "question": "Can I get a refund for a service on eDemand?",
+                "answer": "Refunds are subject to the cancellation policy of the service provider. You can contact the service provider or customer support to initiate a refund.",
+                "translated_question": "Can I get a refund for a service on eDemand?",
+                "translated_answer": "Refunds are subject to the cancellation policy of the service provider. You can contact the service provider or customer support to initiate a refund."
+            }
+        ],
+        "default_language": {
+            "code": "en",
+            "name": "English",
+            "is_rtl": "0",
+            "image": "https://edemand.wrteam.me/public/uploads/languages/images/en_1760363113.png"
+        },
+        "translated_landing_page_title": "One Stop Solution For Your All Services",
+        "translated_category_section_title": "Essential Repair Services",
+        "translated_category_section_description": "Discover top-notch services tailored to meet your every need. Our professionals are dedicated to providing reliable and efficient solutions for your home and beyond.",
+        "translated_rating_section_title": "What people say about our services",
+        "translated_rating_section_description": "Read feedback from our valued customers to see how we’ve made a difference for them. Your opinion matters to us—share your experience and help others make informed decisions.",
+        "translated_process_flow_title": "How eDemand Work",
+        "translated_process_flow_description": "Learn how eDemand streamlines the service booking process for you. From selecting your desired service to tracking its progress, our user-friendly platform ensures a seamless experience.",
+        "translated_faq_section_title": "Frequently Asked Questions",
+        "translated_faq_section_description": "Find answers to common questions about our services, how to use the app, and more. If you have any additional questions, feel free to reach out to our support team for further assistance.",
+        "translated_cookie_consent_title": "🍪 We Value Your Privacy",
+        "translated_cookie_consent_description": "This website uses cookies to enhance your browsing experience, analyze site traffic, and serve relevant content. By clicking \"Accept\", you consent to our use of cookies.",
+        "translated_message_for_customer_web": "Our website is currently undergoing scheduled maintenance.\r\nWe’ll be back online shortly — thank you for your patience!"
+    }
+}

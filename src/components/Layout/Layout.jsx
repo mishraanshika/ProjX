@@ -127,7 +127,7 @@ const Layout = ({ children }) => {
         const hasUrlLocation = lat && (lon || lng);
         
         if (!hasUrlLocation) {
-          router.push("/home");
+          router.push("/");
         }
       }
     };

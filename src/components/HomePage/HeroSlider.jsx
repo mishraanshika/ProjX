@@ -168,8 +168,10 @@ const HeroSlider = ({ sliderData }) => {
       swiperInstance.el.addEventListener("mouseenter", stopAutoplay);
       swiperInstance.el.addEventListener("mouseleave", startAutoplay);
       return () => {
-        swiperInstance.el.removeEventListener("mouseenter", stopAutoplay);
-        swiperInstance.el.removeEventListener("mouseleave", startAutoplay);
+        if (swiperInstance?.el) {
+          swiperInstance.el.removeEventListener("mouseenter", stopAutoplay);
+          swiperInstance.el.removeEventListener("mouseleave", startAutoplay);
+        }
       };
     }
   }, []);

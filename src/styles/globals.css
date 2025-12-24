@@ -4,18 +4,26 @@
 
 /* Light Theme */
 :root {
-  --primary-color: #FFD700;
-  --secondary-color: #C5A100;
-  --light-bg-color: #FFF8E7;
-  --text-color: #4B2E05;
+  --primary-color: #C5A100;        /* Antique Gold — main accent */
+  --secondary-color: #FFD700;      /* Royal Gold — for highlights/buttons */
+  --background-color: #FFF8E7;     /* Ivory Sand — warm, soft background */
+  --surface-color: #FFFFFF;        /* Pure white for cards/nav */
+  --text-color: #4B2E05;           /* Deep Mahogany — for main text */
+  --text-muted-color: #6E5A36;     /* Soft brown — for secondary labels */
+  --border-color: #E3D7B6;         /* Light beige border tone */
+  --hover-color: #FFB300;          /* Radiant Amber hover/glow */
 }
 
 /* Dark Theme */
 .dark {
-  --primary-color: #51A7F3;
-  --secondary-color: #0D1115;
-  --light-bg-color: rgba(13, 17, 21, 1);
-  --text-color: #ffffff;
+  --primary-color: #FFD700;        /* Royal Gold — keep bright for contrast */
+  --secondary-color: #C5A100;      /* Antique Gold for secondary highlights */
+  --background-color: #0B0B0B;     /* Deep charcoal black base */
+  --surface-color: #18120B;        /* Slightly lighter surface (cards, nav) */
+  --text-color: #F8F3E6;           /* Warm white text */
+  --text-muted-color: #A39C8D;     /* Soft grey for secondary text */
+  --border-color: #2A1F0C;         /* Subtle brownish border tone */
+  --hover-color: #FFB300;          /* Radiant Amber hover/glow */
 }
 
 
