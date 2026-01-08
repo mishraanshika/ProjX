@@ -2,6 +2,10 @@ import { store } from "../redux/store";
 import api from "./apiMiddleware";
 import * as apiEndPoints from "./apiEndPoints";
 import toast from "react-hot-toast";
+import categoriesData from "../../script/get_categories.json";
+import servicesData from "../../script/get_services.json";
+import searchData from "../../script/search_services_providers.json";
+
 
 // 1. Settings Api
 export const get_settings = async () => {
@@ -111,28 +115,14 @@ export const getCategoriesApi = async ({
   is_landing_page = 0,
 }) => {
   try {
-    const formData = new FormData();
-    formData.append("latitude", latitude);
-    formData.append("longitude", longitude);
-    formData.append("category_id", category_id);
-    formData.append("slug", slug);
-    formData.append("is_landing_page", is_landing_page);
-    if (search) {
-      formData.append("search", search);
-    }
-
-    const response = await api.post(apiEndPoints.getCategory, formData);
-
-    if (response.status !== 200) {
-      throw new Error("Failed to fetch categories");
-    }
-
-    return response?.data;
+    // Mocked response: ignore all params and return static data
+    return categoriesData;
   } catch (error) {
     console.error("Error fetching categories:", error);
     return null;
   }
 };
+
 
 // 7. contact us api
 export const contactUsApi = async ({
@@ -283,99 +273,26 @@ export const registerUserApi = async ({
 };
 
 // 11. get services
-export const allServices = async ({
-  id = "",
-  partner_id = "",
-  company_name = "",
-  latitude = "",
-  longitude = "",
-  offset = "",
-  limit = "",
-  search = "",
-  slug = "",
-  provider_slug = "",
-}) => {
+export const getServicesApi = async (params) => {
   try {
-    const formData = new FormData();
-    if (id) {
-      formData.append("id", id);
-    }
-    if (latitude) {
-      formData.append("latitude", latitude);
-    }
-    if (longitude) {
-      formData.append("longitude", longitude);
-    }
-    if (partner_id) {
-      formData.append("partner_id", partner_id);
-    }
-    if (company_name) {
-      formData.append("company_name", company_name);
-    }
-    if (offset) {
-      formData.append("offset", offset);
-    }
-    if (limit) {
-      formData.append("limit", limit);
-    }
-    if (search) {
-      formData.append("search", search);
-    }
-    if (slug) {
-      formData.append("slug", slug);
-    }
-    if (provider_slug) {
-      formData.append("provider_slug", provider_slug);
-    }
-
-    const response = await api.post(apiEndPoints.getServices, formData);
-
-    if (response.status === 401) {
-      toast.error("Something Went Wrong");
-      return false;
-    }
-
-    return response?.data; // Assuming response.data contains the services data
+    return servicesData;
   } catch (error) {
-    console.error("Error in allServices:", error);
-    throw error; // Re-throw the error to handle it further up the call stack if needed
+    console.error("Error fetching services:", error);
+    return null;
   }
 };
+
 
 // 12. search_services_providers
-export const search_services_providers = async ({
-  search = "",
-  latitude = "",
-  longitude = "",
-  type = "",
-  limit = 10,
-  offset = 0,
-}) => {
+export const searchServicesProvidersApi = async (formData) => {
   try {
-    const formData = new FormData();
-    formData.append("search", search);
-    formData.append("latitude", latitude);
-    formData.append("longitude", longitude);
-    formData.append("type", type);
-    formData.append("limit", limit);
-    formData.append("offset", offset);
-
-    const response = await api.post(
-      apiEndPoints.searchServicesProviders,
-      formData
-    );
-
-    if (response.status === 401) {
-      toast.error("Something Went Wrong");
-      return false;
-    }
-
-    return response?.data; // Assuming the response is JSON
+    return searchData;
   } catch (error) {
-    console.error("Error in search_services_providers:", error);
-    throw error;
+    console.error("Error searching services:", error);
+    return null;
   }
 };
+
 
 // 13. update user
 export const update_user = async ({

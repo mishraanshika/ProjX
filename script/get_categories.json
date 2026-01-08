@@ -1,0 +1,24 @@
+{
+  "error": false,
+  "message": "Categories fetched successfully",
+  "data": [
+    {
+      "id": 1,
+      "name": "Temple Services",
+      "image": "",
+      "status": 1
+    },
+    {
+      "id": 2,
+      "name": "Religious Rituals",
+      "image": "",
+      "status": 1
+    },
+    {
+      "id": 3,
+      "name": "Pilgrimage Assistance",
+      "image": "",
+      "status": 1
+    }
+  ]
+}

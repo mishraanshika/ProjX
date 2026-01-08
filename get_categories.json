@@ -1,0 +1,87 @@
+{
+    "title": "CodeIgniter\\Database\\Exceptions\\DatabaseException",
+    "type": "CodeIgniter\\Database\\Exceptions\\DatabaseException",
+    "code": 500,
+    "message": "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' ), POINT(`u`.`longitude`, `u`.`latitude` ))/1000 as distance\nFROM `users` `u`\nJ' at line 1",
+    "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Database/BaseConnection.php",
+    "line": 692,
+    "trace": [
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php",
+            "line": 327,
+            "function": "query",
+            "class": "mysqli",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Database/BaseConnection.php",
+            "line": 738,
+            "function": "execute",
+            "class": "CodeIgniter\\Database\\MySQLi\\Connection",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Database/BaseConnection.php",
+            "line": 652,
+            "function": "simpleQuery",
+            "class": "CodeIgniter\\Database\\BaseConnection",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Database/BaseBuilder.php",
+            "line": 1649,
+            "function": "query",
+            "class": "CodeIgniter\\Database\\BaseConnection",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/app/Controllers/api/V1.php",
+            "line": 1774,
+            "function": "get",
+            "class": "CodeIgniter\\Database\\BaseBuilder",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/CodeIgniter.php",
+            "line": 933,
+            "function": "get_categories",
+            "class": "App\\Controllers\\api\\V1",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/CodeIgniter.php",
+            "line": 507,
+            "function": "runController",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/CodeIgniter.php",
+            "line": 354,
+            "function": "handleRequest",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Boot.php",
+            "line": 334,
+            "function": "run",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/vendor/codeigniter4/framework/system/Boot.php",
+            "line": 67,
+            "function": "runCodeIgniter",
+            "class": "CodeIgniter\\Boot",
+            "type": "::"
+        },
+        {
+            "file": "/www/wwwroot/edemand.wrteam.me/index.php",
+            "line": 72,
+            "function": "bootWeb",
+            "class": "CodeIgniter\\Boot",
+            "type": "::"
+        }
+    ]
+}
