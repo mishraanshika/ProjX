@@ -1,113 +1,96 @@
 {
-    "error": false,
-    "message": "Services fetched successfully",
-    "data": [
-        {
-            "id": "90",
-            "user_id": "273",
-            "category_id": "268",
-            "tax_type": "Included",
-            "tax_id": "12",
-            "tax": "0",
-            "title": "Beard Coloring",
-            "slug": "beard-coloring",
-            "description": " Professional beard coloring service to add depth, richness, and vibrancy to your beard, covering grey hairs or creating a bold new look.",
-            "tags": [],
-            "image": "public/uploads/services/1667892389_7b917ec2a29fc844a3b3.jpg",
-            "price": "50",
-            "discounted_price": "40",
-            "number_of_members_required": "1",
-            "duration": "30",
-            "rating": "0",
-            "number_of_ratings": "0",
-            "on_site_allowed": "0",
-            "is_cancelable": "0",
-            "cancelable_till": "",
-            "max_quantity_allowed": "2",
-            "is_pay_later_allowed": "1",
-            "status": "Active",
-            "created_at": "2022-11-08 12:56:29",
-            "updated_at": "2025-05-21 19:19:53",
-            "long_description": "<p>Our Beard Coloring service is designed to give your beard a rich, vibrant color that complements your style. Whether you&rsquo;re looking to cover grey hairs, enhance your natural color, or experiment with a bold new shade, we offer expert beard coloring services tailored to your preferences. We use high-quality, safe hair dyes specifically formulated for facial hair, ensuring long-lasting, natural-looking results that keep your beard looking sharp.</p>",
-            "other_images": [
-                "https://edemand.wrteam.me/public/uploads/services/1688638375_8baaed693c7db508c3a2.jpg",
-                "https://edemand.wrteam.me/public/uploads/services/1688638375_0826b8974301c1d2787a.jpg",
-                "https://edemand.wrteam.me/public/uploads/services/1688638375_bfde90c394694c6944e3.jpg",
-                "https://edemand.wrteam.me/public/uploads/services/1688638375_d03a5020877533172655.jpg"
-            ],
-            "files": [],
-            "faqs": [
-                {
-                    "question": "How long does beard color last?",
-                    "answer": "The color typically lasts 4-6 weeks, depending on your hair growth rate, skin type, and how often you wash your beard. Regular touch-ups can help maintain the color."
-                },
-                {
-                    "question": "Is the dye safe for facial hair?",
-                    "answer": "Yes, we use dyes specifically formulated for facial hair, which are safe for use on the beard and mustache. We also offer patch tests for sensitive skin."
-                },
-                {
-                    "question": "Can I choose a custom color for my beard?",
-                    "answer": "Yes, we offer a range of colors, from natural shades like brown and black to more creative hues like red, blonde, or even bold colors like blue or green."
-                },
-                {
-                    "question": "Do I need to do anything special to maintain my colored beard?",
-                    "answer": "After coloring, we recommend using mild, color-safe beard shampoos and conditioners to maintain the color. You may also want to apply beard oils or balms to keep it soft and hydrated."
-                }
-            ],
-            "at_store": "0",
-            "at_doorstep": "0",
-            "approved_by_admin": "1",
-            "category_name": "Hair color",
-            "translated_category_name": null,
-            "partner_name": "Jack",
-            "parent_id": "265",
-            "need_approval_for_the_service": "0",
-            "provider_slug": "qub-saloon",
-            "translated_title": "Beard Coloring",
-            "translated_description": " Professional beard coloring service to add depth, richness, and vibrancy to your beard, covering grey hairs or creating a bold new look.",
-            "translated_long_description": "<p>Our Beard Coloring service is designed to give your beard a rich, vibrant color that complements your style. Whether you&rsquo;re looking to cover grey hairs, enhance your natural color, or experiment with a bold new shade, we offer expert beard coloring services tailored to your preferences. We use high-quality, safe hair dyes specifically formulated for facial hair, ensuring long-lasting, natural-looking results that keep your beard looking sharp.</p>",
-            "translated_tags": [],
-            "translated_faqs": [
-                {
-                    "question": "How long does beard color last?",
-                    "answer": "The color typically lasts 4-6 weeks, depending on your hair growth rate, skin type, and how often you wash your beard. Regular touch-ups can help maintain the color."
-                },
-                {
-                    "question": "Is the dye safe for facial hair?",
-                    "answer": "Yes, we use dyes specifically formulated for facial hair, which are safe for use on the beard and mustache. We also offer patch tests for sensitive skin."
-                },
-                {
-                    "question": "Can I choose a custom color for my beard?",
-                    "answer": "Yes, we offer a range of colors, from natural shades like brown and black to more creative hues like red, blonde, or even bold colors like blue or green."
-                },
-                {
-                    "question": "Do I need to do anything special to maintain my colored beard?",
-                    "answer": "After coloring, we recommend using mild, color-safe beard shampoos and conditioners to maintain the color. You may also want to apply beard oils or balms to keep it soft and hydrated."
-                }
-            ],
-            "translated_partner_name": "Jack",
-            "total_ratings": "14",
-            "rating_5": "14",
-            "rating_4": "0",
-            "rating_3": "0",
-            "rating_2": "0",
-            "rating_1": "0",
-            "average_rating": "5.00",
-            "total_bookings": 11,
-            "image_of_the_service": "https://edemand.wrteam.me/public/uploads/services/1667892389_7b917ec2a29fc844a3b3.jpg",
-            "status_number": "1",
-            "is_pay_later_allowed_badge": "",
-            "status_badge": "<div class='tag border-0 rounded-md ltr:ml-2 rtl:mr-2 bg-emerald-success text-emerald-success dark:bg-emerald-500/20 dark:text-emerald-100 ml-3 mr-3 mx-5'>Active</div>",
-            "cancelable_badge": "",
-            "cancelable": "0",
-            "tax_title": "MNLP",
-            "tax_percentage": "10",
-            "tax_value": "",
-            "price_with_tax": "40",
-            "original_price_with_tax": "50",
-            "in_cart_quantity": "",
-            "translated_status": "Active"
-        }
-    ],
-    "total": "1"
+  "id": "90",
+  "user_id": "273",
+  "category_id": "268",
+  "tax_type": "Included",
+  "tax_id": "12",
+  "tax": "0",
+  "title": "Satyanarayana Puja",
+  "slug": "satyanarayana-puja",
+  "description": "Traditional Satyanarayana Puja performed by experienced temple priests as per Vedic rituals.",
+  "tags": [],
+  "image": "public/uploads/services/satyanarayana_puja.jpg",
+  "price": "2500",
+  "discounted_price": "2200",
+  "number_of_members_required": "1",
+  "duration": "120",
+  "rating": "0",
+  "number_of_ratings": "0",
+  "on_site_allowed": "0",
+  "is_cancelable": "0",
+  "cancelable_till": "",
+  "max_quantity_allowed": "1",
+  "is_pay_later_allowed": "1",
+  "status": "Active",
+  "created_at": "2022-11-08 12:56:29",
+  "updated_at": "2025-05-21 19:19:53",
+  "long_description": "<p>Satyanarayana Puja is an auspicious Hindu ritual dedicated to Lord Vishnu. This puja is performed to bring prosperity, harmony, and divine blessings to the family. Our experienced temple priests perform the puja following authentic Vedic procedures, including all necessary mantras and rituals. All required puja samagri can be arranged upon request.</p>",
+  "other_images": [
+    "https://example.com/images/puja/puja1.jpg",
+    "https://example.com/images/puja/puja2.jpg"
+  ],
+  "files": [],
+  "faqs": [
+    {
+      "question": "How long does the Satyanarayana Puja take?",
+      "answer": "The puja typically takes around 2 to 2.5 hours depending on the rituals performed."
+    },
+    {
+      "question": "Is puja samagri included?",
+      "answer": "Puja samagri can be included upon request or arranged by the devotee."
+    },
+    {
+      "question": "Can this puja be performed at home?",
+      "answer": "Yes, the puja can be performed at your home or at a temple as per your preference."
+    },
+    {
+      "question": "Is this puja suitable for special occasions?",
+      "answer": "Yes, it is commonly performed during house warming, birthdays, and other auspicious occasions."
+    }
+  ],
+  "at_store": "0",
+  "at_doorstep": "1",
+  "approved_by_admin": "1",
+  "category_name": "Pujas & Rituals",
+  "translated_category_name": null,
+  "partner_name": "Sri Venkateshwara Temple",
+  "parent_id": "265",
+  "need_approval_for_the_service": "0",
+  "provider_slug": "sri-venkateshwara-temple",
+  "translated_title": "Satyanarayana Puja",
+  "translated_description": "Traditional Satyanarayana Puja performed by experienced temple priests as per Vedic rituals.",
+  "translated_long_description": "<p>Satyanarayana Puja is an auspicious Hindu ritual dedicated to Lord Vishnu, performed to seek prosperity and divine blessings. Conducted by qualified temple priests following traditional Vedic practices.</p>",
+  "translated_tags": [],
+  "translated_faqs": [
+    {
+      "question": "How long does the Satyanarayana Puja take?",
+      "answer": "The puja usually takes around 2 to 2.5 hours."
+    },
+    {
+      "question": "Is puja samagri included?",
+      "answer": "Samagri can be included upon request."
+    }
+  ],
+  "translated_partner_name": "Sri Venkateshwara Temple",
+  "total_ratings": "14",
+  "rating_5": "14",
+  "rating_4": "0",
+  "rating_3": "0",
+  "rating_2": "0",
+  "rating_1": "0",
+  "average_rating": "5.00",
+  "total_bookings": 11,
+  "image_of_the_service": "https://example.com/images/puja/satyanarayana_main.jpg",
+  "status_number": "1",
+  "is_pay_later_allowed_badge": "",
+  "status_badge": "<div class='tag border-0 rounded-md ltr:ml-2 rtl:mr-2 bg-emerald-success text-emerald-success dark:bg-emerald-500/20 dark:text-emerald-100 ml-3 mr-3 mx-5'>Active</div>",
+  "cancelable_badge": "",
+  "cancelable": "0",
+  "tax_title": "GST",
+  "tax_percentage": "10",
+  "tax_value": "",
+  "price_with_tax": "2200",
+  "original_price_with_tax": "2500",
+  "in_cart_quantity": "",
+  "translated_status": "Active"
 }

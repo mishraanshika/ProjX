@@ -4,21 +4,21 @@
   "data": [
     {
       "id": 101,
-      "name": "Temple Priest Service",
-      "category_id": 1,
-      "price": 500,
-      "rating": 4.8,
-      "location": "Nearby Temple",
+      "name": "Pandit Ramesh Sharma – Satyanarayana Puja",
+      "category_id": 2,
+      "price": 1800,
+      "rating": 4.9,
+      "location": "Bangalore",
       "image": "",
       "status": 1
     },
     {
       "id": 102,
-      "name": "Puja Arrangement Service",
-      "category_id": 2,
-      "price": 1200,
-      "rating": 4.6,
-      "location": "City Temple",
+      "name": "Sri Lakshmi Temple – Daily Abhishekam",
+      "category_id": 3,
+      "price": 500,
+      "rating": 4.7,
+      "location": "Mysore",
       "image": "",
       "status": 1
     }

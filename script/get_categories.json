@@ -4,19 +4,19 @@
   "data": [
     {
       "id": 1,
-      "name": "Temple Services",
+      "name": "Pujas & Rituals",
       "image": "",
       "status": 1
     },
     {
       "id": 2,
-      "name": "Religious Rituals",
+      "name": "Temple Priests",
       "image": "",
       "status": 1
     },
     {
       "id": 3,
-      "name": "Pilgrimage Assistance",
+      "name": "Temple Services",
       "image": "",
       "status": 1
     }
